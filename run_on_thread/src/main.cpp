@@ -6,7 +6,7 @@
 #include <thread>
 #include <vector>
 
-#include "Jop.h"
+#include "Job.h"
 
 
 // корутина, которая никогда не останавливает своё выполнение,
